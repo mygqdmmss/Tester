@@ -1,0 +1,49 @@
+# ---- Icarus Verilog / GTKWave ----
+*.vvp
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+
+# ---- Verilator / NVBoard build ----
+nvboard/build/
+build/
+obj_dir/
+
+# ---- Vivado project / runs / generated ----
+*.jou
+*.log
+*.pb
+*.str
+*.wdb
+*.wbt
+*.dcp
+*.bit
+*.ltx
+*.rpt
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/.Xil/
+*.gen/
+xsim.dir/
+.cxl.*
+fsm_encoding.os
+webtalk*.xml
+usage_statistics_webtalk.*
+
+# ---- Editor / OS ----
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Python (for any helper scripts) ----
+__pycache__/
+*.pyc
